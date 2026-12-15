@@ -135,7 +135,9 @@
   "//": "ensure that typedoc uses typescript 4.9.4. It prints a warning, but works",
   "overrides": {
     "typescript": "^4.9.5",
-    "@puppeteer/browsers": "^3.2.0"
+    "@puppeteer/browsers": "^3.2.0",
+    "glob": "^14.0.9",
+    "minimatch@>=7.0.0 <11.0.12": "^11.0.12"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [
